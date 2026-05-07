@@ -1,0 +1,29 @@
+{
+  "name": "nova-ainews-workflow",
+  "version": "1.0.0",
+  "description": "Comprehensive workflow automation for Next.js monorepo projects using pnpm workspaces and Turborepo. Includes environment validation, pre-dev checks, code review, deployment validation, automated development, and design-to-code generation.",
+  "author": {
+    "name": "Nova AI News Team"
+  },
+  "keywords": [
+    "nextjs",
+    "monorepo",
+    "turborepo",
+    "pnpm",
+    "workflow",
+    "automation",
+    "validation",
+    "code-review",
+    "deployment",
+    "figma",
+    "design-to-code"
+  ],
+  "commands": [
+    "./nova-setup/SKILL.md",
+    "./nova-dev/SKILL.md",
+    "./nova-review/SKILL.md",
+    "./nova-ship/SKILL.md",
+    "./nova-auto-dev/SKILL.md",
+    "./nova-ui-from-design/SKILL.md"
+  ]
+}
